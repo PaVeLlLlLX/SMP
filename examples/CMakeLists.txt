@@ -1,0 +1,6 @@
+add_executable(demo_app demo_usage.cpp)
+add_executable(demo_nesting demo_nesting.cpp)
+target_link_libraries(demo_app persistent_core)
+target_link_libraries(demo_nesting persistent_core)
+add_executable(demo_full demo_full_features.cpp)
+target_link_libraries(demo_full persistent_core)
